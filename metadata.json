@@ -1,0 +1,6 @@
+{
+  "name": "الملف التأسيسي لمنصة عقارية مركزية في مصر",
+  "description": "وثيقة تأسيسية شاملة (Concept & Business Blueprint) لمنظومة عقارية مركزية في السوق المصري، تشمل نموذج العمل، الأطراف، التكامل الحكومي، تحليل السوق والمنافسين، خارطة الطريق، مع تصدير PDF وأداة تحليل المستندات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

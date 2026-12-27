@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Amiri", "Georgia", serif;
+  --font-sans: "IBM Plex Sans Arabic", "Tahoma", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --color-paper: #F8F6F1;
+  --color-paper-soft: #F1EDE4;
+  --color-surface: #FFFFFF;
+  --color-rule: #DBD4C6;
+  --color-ink: #1C1917;
+  --color-ink-muted: #57534E;
+  --color-ink-subtle: #78716C;
+  --color-lapis: #1B365D;
+  --color-lapis-hover: #142847;
+  --color-bronze: #8A5A2B;
+  --color-forest: #1E4631;
+  --color-crimson: #7F1D1D;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    overflow-x: clip;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.svg-rtl-text text {
+  direction: rtl;
+  unicode-bidi: plaintext;
+}
+
+/* Smooth RTL reading measure for long-form consulting prose */
+.prose-measure {
+  max-width: 72ch;
+}
+
+/* Dedicated A4 RTL Print Stylesheet for crisp PDF export */
+@page {
+  size: A4 portrait;
+  margin: 18mm 16mm 20mm 16mm;
+}
+
+@media print {
+  html, body {
+    background: #ffffff !important;
+    color: #1c1917 !important;
+    font-size: 10.5pt;
+    line-height: 1.65;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-page-break {
+    page-break-before: always;
+    break-before: page;
+  }
+
+  .print-avoid-break {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .print-container {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .print-cover {
+    min-height: 250mm;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: space-between;
+    page-break-after: always;
+    break-after: page;
+    background: #ffffff !important;
+  }
+
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    font-size: 8.8pt !important;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  tr {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  svg {
+    max-width: 100% !important;
+    height: auto !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  * {
+    print-color-adjust: exact !important;
+    -webkit-print-color-adjust: exact !important;
+  }
+
+  a {
+    color: #1B365D !important;
+    text-decoration: none !important;
+  }
+}
+
+.print-only {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
