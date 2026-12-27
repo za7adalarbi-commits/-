@@ -3,6 +3,9 @@ import type {
   PlatformModule,
   StakeholderRole,
 } from './types';
+import coverCairoImg from '../assets/images/cover_cairo_architecture_1798396502040.jpg';
+import archivePlanImg from '../assets/images/editorial_digital_archive_1798396502241.jpg';
+import courtyardImg from '../assets/images/editorial_urban_planning_1798396503189.jpg';
 
 export const COVER_DATA = {
   workingTitle: 'منظومة العقار المصري المركزية',
@@ -12,9 +15,9 @@ export const COVER_DATA = {
   preparedBy: 'فريق استشاري متعدد التخصصات: PropTech · السوق المصري · نماذج الأعمال · التحول الرقمي · الجدوى والمنافسة',
   versionDate: 'ديسمبر 2026',
   targetMarket: 'جمهورية مصر العربية',
-  coverImage: '/src/assets/images/cover_cairo_architecture_1798396502040.jpg',
-  archiveImage: '/src/assets/images/editorial_digital_archive_1798396502241.jpg',
-  courtyardImage: '/src/assets/images/editorial_urban_planning_1798396503189.jpg',
+  coverImage: coverCairoImg,
+  archiveImage: archivePlanImg,
+  courtyardImage: courtyardImg,
 };
 
 export const CHAPTERS: BlueprintChapterMeta[] = [
